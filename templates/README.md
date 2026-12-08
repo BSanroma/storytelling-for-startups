@@ -1,6 +1,6 @@
-# Plantilles de treball
+# Working templates
 
-Fes còpies i omple-les en col·laboració amb el fundador. Marca cada afirmació com a fet, hipòtesi o pendent. No cal omplir totes les caselles.
+Make copies and complete them with the founder. Mark statements as fact, hypothesis or pending. Not every field needs an answer.
 
-- [Intercanvi de valor](intercanvi-de-valor.md)
-- [Mapa de públics i matriu](mapa-i-matriu.md)
+- [Value exchange](value-exchange.md)
+- [Audience map and matrix](audience-map-and-matrix.md)

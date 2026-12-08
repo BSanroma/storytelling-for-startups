@@ -1,29 +1,29 @@
 # Storytelling for Startups
 
-Una metodologia de Bernat Sanromà per ajudar startups a descobrir la transformació que fan possible en la vida de les persones i convertir-la en un relat estratègic, coherent i adaptable a cada públic.
+An open methodology by Bernat Sanromà to help founders discover the transformation their startup makes possible in people's lives and turn it into a coherent, strategic narrative for every audience.
 
-**Estat: primera versió en construcció.** La metodologia encara s'està contrastant amb el seu autor i necessita proves amb emprenedors reals.
+**Status: early prototype.** The methodology is being refined with its author and needs testing with real founders. It is not a substitute for their judgment or for evidence about a business.
 
-## Com funciona
+## What the skill does
 
-La skill acompanya l'emprenedor des de l'intercanvi de valor fins al relat mestre i les seves aplicacions: mapa de públics, matriu de necessitats, pitch deck, web i About Us. No es limita a generar textos: fa preguntes, explora què passa després que algú faci servir el producte i contrasta les hipòtesis amb el fundador.
+This skill acts as a narrative guide: it asks focused questions, explores what happens after someone uses a product, and helps the founder articulate a compelling and credible transformation. It connects the value exchange, audience map, needs matrix, master narrative, creative copy, investor pitch, press stories and website.
 
-## Com utilitzar-la
+## How to use it
 
-- **Entorn compatible amb skills:** fes accessible la carpeta [`skills/storytelling-for-startups`](skills/storytelling-for-startups/) segons el mecanisme d'instal·lació del teu entorn i invoca la skill o demana ajuda amb el relat estratègic d'una startup.
-- **Altres assistents:** proporciona al teu assistent el contingut de [`SKILL.md`](skills/storytelling-for-startups/SKILL.md) i els fitxers de `references/` que siguin pertinents. L'assistent ha de poder llegir-los; copiar només l'enllaç no sempre és suficient.
-- Comença, per exemple: «Ajuda'm a descobrir la transformació que el meu producte fa possible. Fes-me preguntes abans d'escriure el relat».
+- **Skill-compatible environment:** install or make [`skills/storytelling-for-startups`](skills/storytelling-for-startups/) available according to your environment's instructions. Invoke the skill or ask for help with a startup's strategic narrative.
+- **Other assistants:** provide the assistant with [`SKILL.md`](skills/storytelling-for-startups/SKILL.md) and the relevant files in `references/`. It must be able to read those files; a link alone may not be enough.
+- Try: “Help me discover the transformation my startup makes possible. Ask me questions before writing the narrative.”
 
-La metodologia no requereix cap proveïdor ni cap API pròpia. Utilitza l'assistent o model de la teva elecció, configurat per tu. Alguns serveis requereixen compte, credencials o pagament. No enganxis claus en les converses ni en aquest repositori.
+The repository uses no proprietary API and requires no API key. Use your own AI assistant and provider; some services may require an account, credentials or payment. Do not put keys or sensitive business information in this repository. The skill responds in the user's language.
 
-## Recursos
+## Resources
 
-- [Metodologia i eines](skills/storytelling-for-startups/references/metodologia.md)
-- [Públics i matriu narrativa](skills/storytelling-for-startups/references/publics-i-matriu.md)
-- [Creativitat i copywriting](skills/storytelling-for-startups/references/creativitat-i-copy.md)
-- [Aplicacions: pitch, web i indicadors](skills/storytelling-for-startups/references/aplicacions.md)
-- [Plantilles de treball](templates/README.md)
+- [Methodology and value exchange](skills/storytelling-for-startups/references/methodology.md)
+- [Audience map and narrative matrix](skills/storytelling-for-startups/references/audiences-and-matrix.md)
+- [Creativity and copywriting](skills/storytelling-for-startups/references/creativity-and-copy.md)
+- [Applications: pitches, press, websites and impact](skills/storytelling-for-startups/references/applications.md)
+- [Working templates](templates/README.md)
 
-## Autoria i ús
+## Author and license
 
-Metodologia de Bernat Sanromà. El contingut original d'aquest repositori es comparteix sota la llicència [Creative Commons Reconeixement 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ca): es pot compartir i adaptar, també comercialment, amb atribució i indicació dels canvis. Vegeu [LICENSE](LICENSE). Els drets de tercers, les marques i els materials externs no queden automàticament coberts per aquesta llicència. No incloguis dades confidencials, dades personals ni materials de clients sense autorització.
+Methodology by Bernat Sanromà. Original content is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it, including commercially, with attribution and an indication of changes. See [LICENSE](LICENSE). Third-party rights and trademarks are not automatically licensed. Do not publish confidential information, personal data or client materials without authorization.
