@@ -8,6 +8,14 @@ An open methodology by Bernat Sanromà to help founders discover the transformat
 
 This skill acts as a narrative guide: it asks focused questions, explores what happens after someone uses a product, and helps the founder articulate a compelling and credible transformation. It connects the value exchange, audience map, needs matrix, master narrative, creative copy, investor pitch, press stories and website.
 
+## See the method in action
+
+These are fictional, illustrative examples—not verified customer stories or promises:
+
+- **Input:** “Our startup automates financial paperwork for small businesses.” — **Possible discovery:** “A finance director may regain time to think and contribute to strategic decisions.” Ask the founder whether this happens and what evidence exists.
+- **Input:** “We rent urban storage units.” — **Possible discovery:** “For some people, space can make it possible to keep a collection or continue a hobby they love.” Explore real stories before claiming it as impact.
+- **Input:** “We need an investor pitch.” — **Possible next step:** identify who will hear it, what the product actually does, which evidence exists and what the investor may need to understand before drafting.
+
 ## How to use it
 
 - **Skill-compatible environment:** install or make [`skills/storytelling-for-startups`](skills/storytelling-for-startups/) available according to your environment's instructions. Invoke the skill or ask for help with a startup's strategic narrative.
@@ -18,6 +26,7 @@ The repository uses no proprietary API and requires no API key. Use your own AI 
 
 ## Resources
 
+- [Discovery sprint and deliverables](skills/storytelling-for-startups/references/discovery-and-deliverables.md)
 - [Methodology and value exchange](skills/storytelling-for-startups/references/methodology.md)
 - [Audience map and narrative matrix](skills/storytelling-for-startups/references/audiences-and-matrix.md)
 - [Creativity and copywriting](skills/storytelling-for-startups/references/creativity-and-copy.md)
