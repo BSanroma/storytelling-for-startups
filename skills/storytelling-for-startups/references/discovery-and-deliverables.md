@@ -6,6 +6,20 @@ Start with any information the founder already supplied. Ask one question at a t
 
 You may produce a draft sooner when requested. A viable first draft needs a described offering, a priority audience and a plausible change. If any are missing, use explicit provisional assumptions or placeholders; do not pretend to have interviewed customers or verified results. When evidence is missing, distinguish verified facts from founder-reported claims, hypotheses and aspirations. During early exploration, a clear hypothesis is enough; avoid interrupting every insight to demand proof. Ask for appropriate evidence when an assertion may appear publicly, support an investment decision or promise a result, or is material to a strategic decision. Suggest a concrete way to verify significant claims. No evidence is not a reason to block a useful clearly qualified draft, but it does limit what can responsibly be asserted as fact.
 
+## Interim synthesis
+
+At a natural pause after the initial round, briefly share three lines: **What we know** (including whose account it is), **What is missing** (including absent evidence or unresolved questions), and **Provisional hypothesis** (a possible transformation, not a fact). Invite the founder to correct it; do not imply that a hypothesis is validated merely because it sounds compelling. Adapt the format to the situation and do not interrupt a flowing conversation just to fill a template.
+
+## Quick narrative mode
+
+Use this shorter route when the founder asks for speed or has little time. Review supplied materials first, skip questions already answered and ask up to three questions one at a time:
+
+1. What does the product do, for whom, and what problem or friction does it address?
+2. What changes after someone uses it, and what might that make possible in their life or work?
+3. Who will hear this narrative and what evidence or real example is available, if any?
+
+Then present the three-line synthesis and a roughly 100-word provisional master narrative. Label assumptions and unavailable evidence, and invite the founder to refine it. If the founder requests immediate copy, draft with placeholders rather than requiring three answers. This mode does not produce a validated transformation, complete audience map or full foundation document. Offer deeper work as an option, not an obligation.
+
 ## Transformation card
 
 Before a longer foundation document, offer a concise one-page transformation card when useful; adapt it to the conversation and do not force a form on the founder. Capture the priority audience; the person and context; pain or friction; current alternative; product and solution; the change after use; a possible deeper transformation; evidence or its absence; limitations and counterexamples; and the next validation question. Label each item as verified fact, founder-reported claim, hypothesis, aspiration or unknown as appropriate. Show it for correction; it is a working synthesis, not proof of impact. A reusable template is available at [transformation-card.md](../../../templates/transformation-card.md).

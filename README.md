@@ -16,6 +16,22 @@ These are fictional, illustrative examples—not verified customer stories or pr
 - **Input:** “We rent urban storage units.” — **Possible discovery:** “For some people, space can make it possible to keep a collection or continue a hobby they love.” Explore real stories before claiming it as impact.
 - **Input:** “We need an investor pitch.” — **Possible next step:** identify who will hear it, what the product actually does, which evidence exists and what the investor may need to understand before drafting.
 
+## The transformation card
+
+The [Transformation Card](templates/transformation-card.md) is a short, editable checkpoint between discovery and a larger foundation document. For example:
+
+| Field | Illustrative working note |
+| --- | --- |
+| Audience | Finance lead at a small business. |
+| Friction | Too much time spent reconciling invoices. |
+| Solution | Software that automates part of the process. |
+| Change | More time available for other work — hypothesis. |
+| Possible transformation | More opportunity to contribute to strategic decisions — hypothesis. |
+| Evidence and limits | Unknown; ask the founder for a real example or pilot data. |
+| Next question | What did a finance lead actually do with any time recovered? |
+
+This fictional example illustrates the method; it does not demonstrate an actual result.
+
 ## A short example conversation
 
 *Illustrative and fictional: the transformation has not been validated.*
@@ -47,6 +63,7 @@ The repository uses no proprietary API and requires no API key. Use your own AI 
 - [Audience map and narrative matrix](skills/storytelling-for-startups/references/audiences-and-matrix.md)
 - [Creativity and copywriting](skills/storytelling-for-startups/references/creativity-and-copy.md)
 - [Applications: pitches, press, websites and impact](skills/storytelling-for-startups/references/applications.md)
+- [Transformation card](templates/transformation-card.md)
 - [Working templates](templates/README.md)
 
 ## Author and license

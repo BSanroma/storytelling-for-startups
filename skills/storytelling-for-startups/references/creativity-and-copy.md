@@ -30,6 +30,15 @@ Explore the world the startup wants to help transform: the status quo, tension a
 
 Connect vision to the actual product, audiences and supporting facts. Distinguish aspiration, hypothesis and demonstrated impact; environmental comparisons depend on metrics, data and conditions. A startup may aspire to contribute without claiming to be the only solution.
 
+## Generic versus concrete copy
+
+These are invented examples of editorial direction, not verified claims. Substitute actual product and user details, and check the proposed result with the founder.
+
+- **Generic:** “We streamline financial operations.” **More concrete:** “Help finance teams spend less time reconciling invoices and more time reviewing the decisions behind the numbers.” The time saving and resulting use of time are hypotheses until supported.
+- **Generic:** “A game-changing storage solution.” **More concrete:** “Rent space for the costumes, collections or equipment that no longer fit at home.” Only name objects, features and benefits that suit the actual offering and audience.
+
+A more concrete sentence is not automatically more truthful. Do not invent metrics, outcomes, customer stories or promises to make copy sound specific. If a number is useful but unknown, mark it as a placeholder to verify.
+
 ## From discovery to creative territory
 
 1. Identify person, context, pain, concrete change, possible transformation and evidence. There may be multiple transformations.
