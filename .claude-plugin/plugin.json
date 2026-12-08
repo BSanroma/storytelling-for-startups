@@ -1,0 +1,14 @@
+{
+  "name": "storytelling-for-startups-st4st",
+  "displayName": "Storytelling for Startups",
+  "version": "0.1.0",
+  "description": "Guide founders through narrative discovery, audience mapping, and credible storytelling using Bernat Sanroma's ST4ST methodology.",
+  "author": {
+    "name": "Bernat Sanroma",
+    "url": "https://github.com/BSanroma"
+  },
+  "homepage": "https://github.com/BSanroma/storytelling-for-startups",
+  "repository": "https://github.com/BSanroma/storytelling-for-startups",
+  "license": "CC-BY-4.0",
+  "keywords": ["startup", "storytelling", "narrative", "founders", "strategy"]
+}

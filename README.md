@@ -48,6 +48,10 @@ This fictional example illustrates the method; it does not demonstrate an actual
 
 **Skill:** One possibility is that the tool helps them reclaim a more strategic role. That's a hypothesis for now. Does it fit what you have seen?
 
+## Claude plugin
+
+This repository is also a Claude plugin containing the `storytelling-for-startups` skill. It contains only Markdown and metadata: it does not run code, fetch data, connect to services or require an API key. To test it locally with Claude Code, clone the repository and run `claude --plugin-dir ./storytelling-for-startups`. In Claude, ask the skill to help you explore a startup narrative. The plugin is not yet listed in Anthropic's official directory.
+
 ## How to use it
 
 - **Skill-compatible environment:** install or make [`skills/storytelling-for-startups`](skills/storytelling-for-startups/) available according to your environment's instructions. Invoke the skill or ask for help with a startup's strategic narrative.
