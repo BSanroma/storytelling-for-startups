@@ -1,0 +1,8 @@
+# Local casework and credentials must never be published
+examples/private/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
