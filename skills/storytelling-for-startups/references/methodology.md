@@ -22,7 +22,7 @@ Ask: What do we sell? What is the customer actually buying? What do they stop do
 
 Barbecue: (1) buy the appliance; (2) receive advice, recipes or support and perhaps leave a review; (3) gather friends, organize a meal and create shared memories. These are illustrative, not universal. The discovery may change how a startup defines its market or makes product and business decisions.
 
-Bernat identifies his model as an adaptation of the value creation spheres developed by Christian Grönroos and Päivi Voima (2013). Retain that attribution for the model; the complete bibliographic reference remains to be verified. Do not attribute the entire ST4ST methodology to that work.
+Bernat identifies his model as an adaptation of the value creation spheres developed by Christian Grönroos and Päivi Voima (2013). Reference: Grönroos, C., & Voima, P. (2013). Critical service logic: making sense of value creation and co-creation. *Journal of the Academy of Marketing Science, 41*(2), 133–150. https://doi.org/10.1007/s11747-012-0308-3 Retain that attribution for the model. Do not attribute the entire ST4ST methodology to that work.
 
 ## From pain to change to transformation
 

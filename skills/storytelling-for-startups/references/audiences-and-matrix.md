@@ -30,7 +30,7 @@ For example, concerns about working conditions on a delivery platform may affect
 
 ## Two related instruments
 
-The classical pyramid used in the course has five levels: physiological needs, safety, belonging, esteem and self-actualization. Treat it as a lens, not a mandatory order or psychological diagnosis.
+The classical pyramid has five levels: physiological needs, safety, belonging, esteem and self-actualization. Treat it as a lens, not a mandatory order or psychological diagnosis.
 
 Bernat's MusicList narrative matrix adapts the layers to **rational, safety, belonging, recognition and self-actualization**. Rational is a distinct narrative category, not physiological need: start by clearly describing what the project is and does for the audience, then add relevant features and arguments.
 

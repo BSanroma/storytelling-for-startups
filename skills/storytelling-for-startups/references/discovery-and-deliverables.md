@@ -22,7 +22,7 @@ Then present the three-line synthesis and a roughly 100-word provisional master 
 
 ## Transformation card
 
-Before a longer foundation document, offer a concise one-page transformation card when useful; adapt it to the conversation and do not force a form on the founder. Capture the priority audience; the person and context; pain or friction; current alternative; product and solution; the change after use; a possible deeper transformation; evidence or its absence; limitations and counterexamples; and the next validation question. Label each item as verified fact, founder-reported claim, hypothesis, aspiration or unknown as appropriate. Show it for correction; it is a working synthesis, not proof of impact. A reusable template is available at [transformation-card.md](../../../templates/transformation-card.md).
+Before a longer foundation document, offer a concise one-page transformation card when useful; adapt it to the conversation and do not force a form on the founder. Capture the priority audience; the person and context; pain or friction; current alternative; product and solution; the change after use; a possible deeper transformation; evidence or its absence; limitations and counterexamples; and the next validation question. Label each item as verified fact, founder-reported claim, hypothesis, aspiration or unknown as appropriate. Show it for correction; it is a working synthesis, not proof of impact. A reusable template is available at [transformation-card.md](../assets/transformation-card.md).
 
 ## Foundation session
 
@@ -40,7 +40,7 @@ Use these as practical starting points, not a mandatory bundle. Adapt language, 
 - **Investor angles:** three distinct, concise approaches anchored in the same reality, such as market opportunity, business model and human or systemic transformation. Clearly mark missing evidence; do not imply every investor has the same priorities.
 - **Press headlines:** three genuinely different news angles tied to public relevance, not just company promotion. Validate facts and identify a timely event before pitching.
 
-For the previously discussed three-piece package, use the fuller press article, TED-style talk and investor speech guidance in [applications.md](applications.md).
+For a package of complementary narrative pieces, use the fuller press article, TED-style talk and investor speech guidance in [applications.md](applications.md).
 
 ## Quality pass
 

@@ -1,0 +1,14 @@
+{
+  "name": "st4st-marketplace",
+  "owner": {
+    "name": "Bernat Sanromà"
+  },
+  "plugins": [
+    {
+      "name": "storytelling-for-startups-st4st",
+      "source": "./",
+      "description": "Strategic narrative discovery for startup founders."
+    }
+  ],
+  "description": "Open narrative discovery tools for startup founders."
+}

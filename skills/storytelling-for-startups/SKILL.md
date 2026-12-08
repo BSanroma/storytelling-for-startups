@@ -1,6 +1,6 @@
 ---
 name: storytelling-for-startups
-description: Help startup founders discover the human transformation their product enables and build a strategic narrative, stakeholder map, audience-specific messages, pitch or website from Bernat Sanromà's methodology.
+description: Guide startup founders in discovering human transformation and building credible narratives. Use for startup stories, positioning, messaging, pitches, investor narratives, About Us pages, or press angles, even when storytelling is not mentioned.
 ---
 
 # Strategic storytelling for startups
@@ -46,7 +46,7 @@ Read [creativity-and-copy.md](references/creativity-and-copy.md) when developing
 - Decide the startup's role in people's lives and use archetypes as a flexible consistency aid, not a compulsory label. Design an emotional journey appropriate to audience and context. Intentional emotional structure does not guarantee a response or precise control of hormones.
 - Apply the layered company narrative to the requested artifact, selecting and ordering layers for its audience and purpose; see [applications.md](references/applications.md) for press releases, investor summaries, pitch deck, landing or project website structure and copy, About Us and business-plan metrics. Tie human ambition to evidence and credible mechanisms. Separate targets, reach, engagement, observed outcomes and causal impact.
 
-Read [methodology.md](references/methodology.md) when facilitating discovery or reproducing the value-exchange visual. Read [audiences-and-matrix.md](references/audiences-and-matrix.md) for stakeholder mapping or the needs matrix. Read [applications.md](references/applications.md) when creating specific deliverables. Templates in the repository's `templates/` are optional; if unavailable, recreate the relevant structure.
+Read [methodology.md](references/methodology.md) when facilitating discovery or reproducing the value-exchange visual. Read [audiences-and-matrix.md](references/audiences-and-matrix.md) for stakeholder mapping or the needs matrix. Read [applications.md](references/applications.md) when creating specific deliverables. Use the bundled [templates](assets/) when helpful; adapt them to the conversation.
 
 ## Editorial quality
 

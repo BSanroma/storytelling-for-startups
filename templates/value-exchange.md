@@ -11,7 +11,7 @@
 
 **Layer 3 — impact on life: what does the product make possible after the purchase?** …
 
-Bernat Sanromà attributes his adaptation of this model to the value creation spheres of Grönroos and Voima (2013); the complete bibliographic reference remains to be verified.
+Bernat Sanromà attributes his adaptation of this model to the value creation spheres of Grönroos and Voima (2013); the reference is Grönroos, C., & Voima, P. (2013). Critical service logic: making sense of value creation and co-creation. *Journal of the Academy of Marketing Science, 41*(2), 133–150. https://doi.org/10.1007/s11747-012-0308-3
 
 **Person and context before use:** …
 
