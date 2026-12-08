@@ -16,6 +16,22 @@ These are fictional, illustrative examples—not verified customer stories or pr
 - **Input:** “We rent urban storage units.” — **Possible discovery:** “For some people, space can make it possible to keep a collection or continue a hobby they love.” Explore real stories before claiming it as impact.
 - **Input:** “We need an investor pitch.” — **Possible next step:** identify who will hear it, what the product actually does, which evidence exists and what the investor may need to understand before drafting.
 
+## A short example conversation
+
+*Illustrative and fictional: the transformation has not been validated.*
+
+**Founder:** We automate financial paperwork for small businesses.
+
+**Skill:** Who feels that paperwork most in their day-to-day work?
+
+**Founder:** Often the finance director, who spends hours reconciling invoices.
+
+**Skill:** That sounds like a lot of attention spent on routine work. If the process takes less time, what might that person do differently?
+
+**Founder:** They could have more time to analyze the business and help with decisions.
+
+**Skill:** One possibility is that the tool helps them reclaim a more strategic role. That's a hypothesis for now. Does it fit what you have seen?
+
 ## How to use it
 
 - **Skill-compatible environment:** install or make [`skills/storytelling-for-startups`](skills/storytelling-for-startups/) available according to your environment's instructions. Invoke the skill or ask for help with a startup's strategic narrative.
