@@ -16,5 +16,8 @@
     "narrative",
     "founders",
     "strategy"
-  ]
+  ],
+  "privacyPolicyUrl": "https://github.com/BSanroma/storytelling-for-startups/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/BSanroma/storytelling-for-startups/issues",
+  "documentationUrl": "https://github.com/BSanroma/storytelling-for-startups#readme"
 }

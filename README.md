@@ -81,6 +81,10 @@ The repository uses no proprietary API and requires no API key. Use your own AI 
 - [Transformation card](templates/transformation-card.md)
 - [Working templates](templates/README.md)
 
+## Privacy
+
+See [Privacy](PRIVACY.md) for what the skill does and how your chosen assistant and tools handle information.
+
 ## Author and license
 
 Methodology by Bernat Sanromà. Original content is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it, including commercially, with attribution and an indication of changes. See [LICENSE](LICENSE). Third-party rights and trademarks are not automatically licensed. Do not publish confidential information, personal data or client materials without authorization.
